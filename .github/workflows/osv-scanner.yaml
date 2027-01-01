@@ -18,7 +18,7 @@ permissions:
 jobs:
   scan:
     name: Scan dependencies
-    uses: google/osv-scanner-action/.github/workflows/osv-scanner-reusable.yml@32d3cd482bdadfb38b186c0ad1b031902d55d932 # v2.7.1
+    uses: google/osv-scanner-action/.github/workflows/osv-scanner-reusable.yml@b063649de1d90608953d3544d68935524358a428 # v2.8.1
     permissions:
       # reusable workflow が要求する権限（SARIF を Code Scanning にアップロードするため security-events: write が必要）
       actions: read
